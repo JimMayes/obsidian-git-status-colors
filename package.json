@@ -1,0 +1,21 @@
+{
+  "name": "obsidian-git-status-colors",
+  "version": "0.1.0",
+  "description": "Highlights files in the Obsidian file explorer based on git status.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "node esbuild.config.mjs production"
+  },
+  "keywords": [],
+  "author": "Jim Mayes",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^16.11.6",
+    "esbuild": "0.17.3",
+    "obsidian": "latest",
+    "typescript": "4.7.4",
+    "tslib": "2.4.0",
+    "builtin-modules": "3.3.0"
+  }
+}

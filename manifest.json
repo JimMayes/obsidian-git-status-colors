@@ -1,0 +1,9 @@
+{
+  "id": "git-status-colors",
+  "name": "Git Status Colors",
+  "version": "0.1.0",
+  "minAppVersion": "0.15.0",
+  "description": "Highlights files in the file explorer based on their git status (modified, new, deleted).",
+  "author": "Jim Mayes",
+  "isDesktopOnly": true
+}

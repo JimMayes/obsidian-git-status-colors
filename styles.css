@@ -1,0 +1,20 @@
+/* Modified files — muted yellow/amber */
+.nav-file-title.git-modified .nav-file-title-content {
+  color: #c4a04e;
+}
+
+/* New/untracked files — muted green */
+.nav-file-title.git-new .nav-file-title-content {
+  color: #6fbf73;
+}
+
+/* Folders — match the color of their contents, slightly subtler */
+.nav-folder-title.git-has-changes.git-modified .nav-folder-title-content {
+  color: #c4a04e;
+  opacity: 0.8;
+}
+
+.nav-folder-title.git-has-changes.git-new .nav-folder-title-content {
+  color: #6fbf73;
+  opacity: 0.8;
+}
